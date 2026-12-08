@@ -1,0 +1,32 @@
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.review-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+.review-table th,
+.review-table td {
+  padding: 12px;
+  border: 1px solid #dbe3ef;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.review-table th {
+  color: #334155;
+  background: #eef3f9;
+  font-size: 14px;
+}
+
+.review-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.review-table td {
+  min-width: 90px;
+}
