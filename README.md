@@ -1,5 +1,16 @@
 Live Reviews – Real-Time Review Management Application
 
+
+
+.env //
+PORT=5000
+MONGODB_URI=
+CLIENT_URL=http://localhost:5173
+
+
+
+
+
 A full-stack web application that allows users to create, view, edit, and delete reviews. The application uses Socket.IO to provide real-time updates across multiple connected clients without requiring a page refresh.
 
 1. Problem Statement
