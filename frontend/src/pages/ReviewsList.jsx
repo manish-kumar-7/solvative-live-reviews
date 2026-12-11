@@ -89,10 +89,7 @@ function ReviewsList() {
     if (!query) {
       return true;
     }
-    return (
-      review.title.toLowerCase().includes(query) ||
-      review.content.toLowerCase().includes(query)
-    );
+    return review.content.toLowerCase().includes(query);
   });
 
   return (
@@ -115,7 +112,7 @@ function ReviewsList() {
           type="search"
           value={search}
           onChange={(event) => setSearch(event.target.value)}
-          placeholder="Search by title or content"
+          placeholder="Search by content"
         />
       </div>
 
