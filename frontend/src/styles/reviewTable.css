@@ -30,3 +30,12 @@
 .review-table td {
   min-width: 90px;
 }
+
+.button-edit {
+  color: #ffffff;
+  background: #16a34a;
+}
+
+.button-edit:hover:not(:disabled) {
+  background: #15803d;
+}

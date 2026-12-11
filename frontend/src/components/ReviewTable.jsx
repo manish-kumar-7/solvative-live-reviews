@@ -35,7 +35,7 @@ function ReviewTable({ reviews, onDelete }) {
               <td>
                 <button
                   type="button"
-                  className="button button-secondary"
+                  className="button button-edit"
                   onClick={() => navigate(`/${review._id}`)}
                 >
                   Edit

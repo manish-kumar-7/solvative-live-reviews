@@ -21,6 +21,10 @@ function ReviewForm({
 
   const handleSubmit = (event) => {
     event.preventDefault();
+    if (!title.trim() && !content.trim()) {
+      setError('Title and content are required.');
+      return;
+    }
     if (!title.trim()) {
       setError('Title is required.');
       return;
